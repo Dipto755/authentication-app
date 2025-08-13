@@ -50,7 +50,7 @@ class SignupView extends StatelessWidget {
     }
 
     try {
-      final url = Uri.parse("http://127.0.0.1:8000/api/user/signup");
+      final url = Uri.parse("http://192.168.0.103:8000/api/user/signup");
       final response = await http.post(
         url,
         headers: {"Content-Type": "application/json"},
